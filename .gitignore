@@ -1,5 +1,8 @@
-.vscode
-output
+/.vscode/*
+!/.vscode/settings.json
+/output/*
+!/output/.gitkeep
 .idea
 *.exe
 teste*
+template

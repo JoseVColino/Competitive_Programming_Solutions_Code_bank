@@ -1,0 +1,8 @@
+{
+    "code-runner.executorMap": {
+        "cpp": "g++ \"$fullFileName\" -o \"$workspaceRoot/output/$fileNameWithoutExt.exe\"; if ($LASTEXITCODE -eq 0) { & \"$workspaceRoot/output/$fileNameWithoutExt.exe\" }"
+    },
+    "code-runner.runInTerminal": true,
+    "c-cpp-compile-run.output-location": "${workspaceFolder}/output",
+    "c-cpp-compile-run.mirror-output-location": true
+}
