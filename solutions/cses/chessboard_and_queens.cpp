@@ -20,45 +20,17 @@ typedef vector<ii> vii;
 
 // (int) 'a' = 97, (int) 'A' = 45
 
-#include <bits/stdc++.h>
-using namespace std;
+void solve(){
 
-char mat[8][8];
-bool col[8], diag1[15], diag2[15];
-int counti = 0;
-
-void search(int y) {
-    if (y == 8) {
-        counti++;
-        return; 
-    }
-
-    for (int x = 0; x < 8; x++) {
-        if (mat[y][x] == '*' || col[x] || diag1[x + y] || diag2[x - y + 7]) {
-            continue;
-        }
-
-        col[x] = diag1[x + y] = diag2[x - y + 7] = true;
-        search(y + 1);
-        col[x] = diag1[x + y] = diag2[x - y + 7] = false;
-    }
+    
 }
 
-void solve() {
-    for (int i = 0; i < 8; i++) {
-        for (int j = 0; j < 8; j++) {
-            cin >> mat[i][j];
-        }
-    }
+int main(){
 
-    search(0);
-    cout << counti << '\n';
-}
-
-int main() {
     ios::sync_with_stdio(0);
     cin.tie(0);
 
-    solve();
+    nested();
+
     return 0;
 }
